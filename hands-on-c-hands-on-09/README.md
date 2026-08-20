@@ -10,7 +10,7 @@
 
 | Nome | RM |
 |------|-----|
-| **Isadora Meneghetti** | RM556326 |
+| **Vitor Couto** | RM554965 |
 
 ---
 
@@ -354,6 +354,6 @@ Inserindo dados iniciais...
 
 <p align="center">
   <b>FIAP - Faculdade de Informática e Administração Paulista</b><br>
-  Desenvolvido com ❤️ por <b>Isadora Meneghetti</b><br>
+  Desenvolvido com ❤️ por <b>Vitor Couto</b><br>
   © 2026 - Todos os direitos reservados
 </p>
